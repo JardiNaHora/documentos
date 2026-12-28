@@ -1,38 +1,41 @@
-# Protótipos do Projeto
+# Protótipos
 
-Neste documento, apresentamos diversos protótipos que ajudam a entender a interface do usuário do JardiNaHora.
+Os desenhos de 2023 deram origem ao painel. As telas de hoje estão na [demonstração](https://jardinahora.github.io/frontend/), com dados fictícios.
 
-<details>
-  <summary><strong>Tela de Login</strong></summary>
-  <br>
-  <p><img src="https://github.com/JardiNaHora/documentos/blob/main/assets/prototipo-login.png" alt="Tela de Login"></p>
-  Esta é a tela de login, onde os usuários podem entrar no sistema.
-</details>
+## Comparação
 
-<details>
-  <summary><strong>Tela de Esqueci Minha Senha</strong></summary>
-  <br>
-  <p><img src="https://github.com/JardiNaHora/documentos/blob/main/assets/prototipo-esqueci-a-senha.png" alt="Tela de Esqueci Minha Senha"></p>
-  Esta é a tela onde os usuários podem recuperar suas senhas.
-</details>
+| Desenho de 2023 | Hoje | Ainda não existe |
+| --- | --- | --- |
+| [Entrar](#entrar) | Entrada com e-mail e senha ou com o Google, e o mapa sem entrar | Botão "Cadastrar" e "Esqueceu sua senha?" |
+| [Esqueci a senha](#esqueci-a-senha) | Não existe | A tela e o envio do e-mail |
+| [Rastreio](#rastreio) | Mapa, lugar do ônibus e próxima viagem em cada sentido | Previsão de chegada, caminho pelas ruas e "Viagem: 4 de 4" |
+| [Histórico](#histórico) | Escolha do mês, com os totais e uma linha por registro | Uma linha para cada viagem |
+| [Detalhe da viagem](#detalhe-da-viagem) | Não existe. A lista já mostra data, motorista, veículo, viagens e quilômetros | Hora de partida e de chegada |
 
-<details>
-  <summary><strong>Tela de Rastreio</strong></summary>
-  <br>
-  <p><img src="https://github.com/JardiNaHora/documentos/blob/main/assets/prototipo-rastreio.png" alt="Tela de Rastreio"></p>
-  Esta é a tela onde os usuários podem rastrear a "Jardineira".
-</details>
+"Viagem: 4 de 4" depende de uma informação que o campus não publica: veja a [dúvida 1](DUVIDAS.md#1-o-que-significa-agora-até-1220).
 
-<details>
-  <summary><strong>Tela de Histórico</strong></summary>
-  <br>
-  <p><img src="https://github.com/JardiNaHora/documentos/blob/main/assets/prototipo-historico.png" alt="Tela de Histórico"></p>
-  Esta é a tela onde os usuários podem ver o histórico de viagens da "Jardineira".
-</details>
+## Telas que não estavam nos desenhos
 
-<details>
-  <summary><strong>Tela de Detalhe da Viagem</strong></summary>
-  <br>
-  <p><img src="https://github.com/JardiNaHora/documentos/blob/main/assets/prototipo-detalhe.png" alt="Tela de Detalhe da Viagem"></p>
-  Esta é a tela onde os usuários podem ver os detalhes de uma viagem específica.
-</details>
+Horários, Avisos, Relatório, Ocorrência, Viagens feitas, Veículo e Cadastros. O [painel](https://github.com/JardiNaHora/frontend/blob/development/README.md#telas) descreve cada uma.
+
+## Desenhos de 2023
+
+### Entrar
+
+![Desenho da entrada: e-mail, senha, recuperar senha, cadastrar e Google](../assets/prototipo-login.png)
+
+### Esqueci a senha
+
+![Desenho da recuperação de senha: campo de e-mail e botão](../assets/prototipo-esqueci-a-senha.png)
+
+### Rastreio
+
+![Desenho do rastreio: mapa com o caminho, previsão de chegada, partida, chegada e número da viagem](../assets/prototipo-rastreio.png)
+
+### Histórico
+
+![Desenho do histórico: mês, ano e lista de viagens](../assets/prototipo-historico.png)
+
+### Detalhe da viagem
+
+![Desenho do detalhe: data, partida, chegada e distância](../assets/prototipo-detalhe.png)
