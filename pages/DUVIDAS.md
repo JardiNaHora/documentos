@@ -2,7 +2,7 @@
 
 Regras que não têm fonte. As recomendações são sugestões: nenhuma vale como regra antes da decisão do responsável pelo projeto.
 
-A busca, em 28/12/2026, passou por estes documentos, pelo código e pelo histórico do painel e da API, e pelo site do campus.
+A busca, em 28/12/2026, passou por estes documentos, pelo código do painel e da API e pelo site do campus. O [miniguia do estudante](https://h-portal.ifce.edu.br/documents/9236/miniguia_2024_ret01b.pdf), de 2024, não fala da Jardineira.
 
 ## 1. O que significa "Agora, até 12:20"?
 
